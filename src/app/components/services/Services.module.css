@@ -102,6 +102,7 @@
     justify-content: end;
 }
 
+
 @media (min-width: 768px) {
     .services{
         padding: 3em 5em;
