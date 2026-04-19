@@ -13,6 +13,9 @@
   --color-border-soft: rgba(255, 255, 255, 0.08);
   --color-border-accent: rgba(129, 140, 248, 0.45);
 
+  --color-primary-soft: rgba(99, 101, 241, 0.1);
+  --shadow-primary-soft: 1px 4px 12px var(--color-primary-soft);
+
   --font-display: 'Syne', sans-serif;
   --font-body: 'Space Grotesk', sans-serif;
 
