@@ -1,6 +1,7 @@
 import Hero from "./components/hero/Hero";
 import Portfolio from "./components/portoflio/Portfolio";
 import Process from "./components/process/Processo";
+import Seo from "./components/seo/Seo";
 import Services from "./components/services/Services";
 
 export default function App(){
@@ -11,6 +12,8 @@ export default function App(){
     <Services />
     <Portfolio />
     <Process />
+    {/* testimonials */}
+    <Seo />
     </>
 
   )
