@@ -39,11 +39,12 @@ export default function Portfolio(){
                                 <span>PORTO ALEGRE, RS</span>
                             </div>
 
-                            <Link href={'https://terapiasdocorpo.com.br/'}
+                            <a href="https://terapiasdocorpo.com.br/"
+                            target='_blank' rel='noopener noreferrer' 
                             className={styles.goToProject}>
                                 <span>Ver Projeto</span>
                                 <BsArrowRight />
-                            </Link>
+                            </a>
                         </div>
                     </div>
 
@@ -54,11 +55,12 @@ export default function Portfolio(){
                                 <h3>J.A Segurança Eletrônica</h3>
                                 <span>CANOAS, RS</span>
                             </div>
-                            <Link href={'https://jasegurancars.com.br/'}
+                            <a href="https://jasegurancars.com.br/"
+                            target='_blank' rel='noopener noreferrer'
                             className={styles.goToProject}>
                                 <span>Ver Projeto</span>
                                 <BsArrowRight />
-                            </Link>
+                            </a>
                         </div>
                     </div>
 
@@ -69,11 +71,12 @@ export default function Portfolio(){
                                 <h3>Dra. Daniela da Silveira</h3>
                                 <span>CANOAS, RS</span>
                             </div>
-                            <Link href={'https://danidermato.com/'}
+                            <a href="https://danidermato.com/"
+                            target='_blank' rel='noopener noreferrer'
                             className={styles.goToProject}>
                                 <span>Ver Projeto</span>
                                 <BsArrowRight />
-                            </Link>
+                            </a>
                         </div>
                     </div>
 
