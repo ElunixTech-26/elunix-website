@@ -3,6 +3,7 @@ import { Space_Grotesk, Syne } from "next/font/google";
 import "./globals.css";
 import Header from "./components/header/Header";
 import Footer from "./components/footer/Footer";
+import Whatsapp from "./components/whatsapp/Whatsapp";
 
 const syne = Syne({
   subsets: ['latin'],
@@ -35,6 +36,7 @@ export default function RootLayout({
       <body className={`${syne.variable} ${spaceGrotesk.variable}`}>
         <Header />
         {children}
+        <Whatsapp />
         <Footer />
       </body>
     </html>

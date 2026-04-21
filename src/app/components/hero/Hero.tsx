@@ -69,16 +69,16 @@ export default function Hero(){
                             <span>Não só bonitos.</span>
                         </h1>
 
-                        <p>Desenvolvemos sites e landing pages para negócios em Canoas e região metropolitana de Porto Alegre, otimizados para o Google e projetados para converter visitante em cliente.</p>
+                        <p className='animate-fade-up'>Desenvolvemos sites e landing pages para negócios em Canoas e região metropolitana de Porto Alegre, otimizados para o Google e projetados para converter visitante em cliente.</p>
                     </div>
 
                     <div className={styles.divBtn}>
-                        <Link href={'/'} className={styles.primaryBtn}>
+                        <Link href={'/'} className={`${styles.primaryBtn} animate-fade-up`}>
                             Solicitar orçamento grátis
                             <BsArrowRight />
                         </Link>
 
-                        <Link href={'/'} className={styles.secondaryBtn}>
+                        <Link href={'/'} className={`${styles.secondaryBtn} animate-fade-up`}>
                             Ver Portfólio
                             <BsArrowUpRight />
                         </Link>

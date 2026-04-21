@@ -1,0 +1,76 @@
+.whatsapp{
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+    z-index: 999; 
+    transition: all 0.3s ease;
+}
+
+@keyframes upDown {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(8px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.icon{
+    background-color: #25d366;
+    box-shadow: 2px 2px 18px rgba(37, 211, 101, 0.5);
+    color: white;
+    font-size: 3.3em;
+    padding: .19em;
+    border-radius: 96px;
+    animation: upDown 6s ease-in-out infinite;
+}
+
+/* Popover escondido por padrão */
+.popover {
+    position: absolute;
+    bottom: 120%;  
+    right: 0;
+    
+    background: #111;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.9em;
+    white-space: nowrap;
+
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+
+    pointer-events: none;  
+}
+
+ .popover::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: 10px;
+
+    border-width: 6px;
+    border-style: solid;
+    border-color: #111 transparent transparent transparent;
+}
+
+/* Hover ativa o popover */
+.whatsapp:hover .popover {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.whatsapp:hover{
+    transform: scale(1.1);
+}
+
+@media (min-width: 768px) {
+    .icon{
+        font-size: 4em;
+    }
+}
