@@ -1,0 +1,86 @@
+.footer{
+    padding: 2.5em .8em;
+    background-color: var(--color-bg-main);
+    border-top: 1px solid var(--color-border-soft);
+ }
+
+.footerContainer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.iconFooter{
+    font-size: 1.2em;
+    transition: all 0.3s ease;
+}
+
+.iconFooter:hover{
+    transform: scale(1.2);
+}
+
+.colunaFooter, .ultCol{
+    display: flex;
+    flex-direction: column;
+    gap: .8em;
+    
+    font-size: .9em;
+}
+
+
+
+.colunaFooter nav ul{
+    display: flex;
+    flex-direction: column;
+    gap: .5em;
+}
+ 
+.colunaFooter span, .description, .ultCol span{
+    font-size: 1em;
+    letter-spacing: 2px;
+    color: var(--color-text-soft);
+}
+
+.logoName span{
+    color: var(--color-primary);
+}
+
+.description{
+    margin: .4em 0;
+    max-width: 250px;
+    letter-spacing: 0px;
+}
+
+.accentText{
+    font-size: .8em;
+    color: var(--color-text-soft);
+}
+
+.copy{
+    display: flex;
+    flex-direction: column;
+    margin-top: 3em;
+    border-top: none;
+    color: var(--color-text-soft);
+    font-size: .85em;
+    text-align: center;
+}
+
+@media (min-width: 768px){
+    
+    .footer{
+        padding: 3em 4em;
+        background-color: var(--color-bg-main);
+    }
+    
+    .footerContainer {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .copy{
+        flex-direction: row;
+        margin-top: 5em;
+        padding: 1em 1.5em;
+        border-top: 1px solid var(--color-border-soft);
+    }
+
+}
