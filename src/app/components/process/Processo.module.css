@@ -1,6 +1,6 @@
 .process{
     background-color: var(--color-bg-main);
-    padding: 2.5em .8em;
+    padding: 5em .8em;
 }
 
 .processContainer {
@@ -176,7 +176,7 @@
 
 @media (min-width: 768px) {
     .process{
-        padding: 3em 5em;
+        padding: 6em 5em;
     }
 
     .titleWrapper h1{

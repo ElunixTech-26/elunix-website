@@ -14,7 +14,12 @@
   --color-border-accent: rgba(129, 140, 248, 0.45);
 
   --color-primary-soft: rgba(99, 101, 241, 0.1);
+  --color-primary-normal: rgba(99, 101, 241, 0.4);
+  --color-primary-hover: rgba(99, 101, 241, 0.7);
+  
   --shadow-primary-soft: 1px 4px 12px var(--color-primary-soft);
+  --shadow-primary-normal: 1px 4px 12px var(--color-primary-normal);
+  --shadow-primary-hover: 1px 4px 24px var(--color-primary-hover);
 
   --font-display: 'Syne', sans-serif;
   --font-body: 'Space Grotesk', sans-serif;
@@ -102,6 +107,12 @@
 }
 
 /* Utility classes */
+.text-soft{
+  font-size: .9em;
+  color: var(--color-text-soft);
+  letter-spacing: 1px;
+}
+
 .gradient-text {
   background: var(--gradient-primary);
   -webkit-background-clip: text;

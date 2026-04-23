@@ -26,7 +26,7 @@ export default function Header(){
                 <nav className="hidden md:block">
                     <ul className={styles.navList}>
                         <li>
-                            <Link className={styles.navLink} href={'/'}>Serviços</Link>
+                            <Link className={styles.navLink} href={'/services'}>Serviços</Link>
                         </li>
                         <li>
                             <Link className={styles.navLink} href={'/'}>Portóflio</Link>
@@ -66,7 +66,7 @@ export default function Header(){
                 <div className={`${styles.mobileMenu} ${isMenuOpen ? styles.mobileMenuActive : ""}`}>
                     <ul>
                         <li><Link href="/#" onClick={closeMenu}>Home</Link></li>
-                        <li><Link href="/" onClick={closeMenu}>Serviços</Link></li>
+                        <li><Link href="/services" onClick={closeMenu}>Serviços</Link></li>
                         <li><Link href="/"onClick={closeMenu}>Portfólio</Link></li>
                         <li><Link href="/" onClick={closeMenu}>Sobre</Link></li>
 

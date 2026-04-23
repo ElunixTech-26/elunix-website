@@ -4,9 +4,12 @@ import Link from 'next/link';
 import styles from './Hero.module.css';
 import { useEffect } from 'react';
 import { BsArrowRight, BsArrowUpRight, BsDot } from 'react-icons/bs';
+import { useRevealOnScroll } from '@/app/hooks/useRevealOnScroll';
 
 
 export default function Hero(){
+
+    useRevealOnScroll();
     
     // lógica da escrita das palavras
     useEffect(() => {
@@ -73,12 +76,12 @@ export default function Hero(){
                     </div>
 
                     <div className={styles.divBtn}>
-                        <Link href={'/'} className={`${styles.primaryBtn} animate-fade-up`}>
+                        <Link href={'/'} className={`${styles.primaryBtn}`} data-reveal='animate-fade-up'>
                             Solicitar orçamento grátis
                             <BsArrowRight />
                         </Link>
 
-                        <Link href={'/'} className={`${styles.secondaryBtn} animate-fade-up`}>
+                        <Link href={'/'} className={`${styles.secondaryBtn}`} data-reveal='animate-fade-up'>
                             Ver Portfólio
                             <BsArrowUpRight />
                         </Link>
@@ -87,7 +90,7 @@ export default function Hero(){
                 </div>
 
                 {/* autorithy section */}
-                <div className={styles.autorithyContainer}>
+                <div className={styles.autorithyContainer} data-reveal='animate-fade-up'>
                     <div className={styles.autorithyItem}>
                         <span>+4</span>
                         <span>PROJETOS ENTREGUES</span>

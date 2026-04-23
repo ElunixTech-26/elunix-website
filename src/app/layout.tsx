@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "./components/header/Header";
 import Footer from "./components/footer/Footer";
 import Whatsapp from "./components/whatsapp/Whatsapp";
+import { useRevealOnScroll } from "./hooks/useRevealOnScroll";
 
 const syne = Syne({
   subsets: ['latin'],

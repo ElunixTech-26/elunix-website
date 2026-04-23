@@ -1,8 +1,9 @@
 'use client'
-import { useEffect, useState } from 'react';
 
+import { useState } from 'react';
 import { BsArrowLeft, BsArrowRight } from 'react-icons/bs';
 import styles from './Processo.module.css';
+import { useRevealOnScroll } from '@/app/hooks/useRevealOnScroll';
 
 const steps = [
     {
@@ -35,6 +36,8 @@ const steps = [
 export default function Process(){
 
     const [current, setCurrent] = useState(0);
+
+    useRevealOnScroll();
     
     // para voltar, pega o índice atual, e diminui 1, o padrão é 0
     const prev = () => setCurrent(i => Math.max(i - 1, 0));
@@ -46,12 +49,12 @@ export default function Process(){
         <section className={styles.process}>
             <div className={styles.processContainer}>
 
-                <div className={styles.divWhat}>
+                <div className={styles.divWhat} data-reveal="animate-fade-in">
                     <div className={styles.divDetail}></div>
                     <span>PROCESSO</span>                    
                 </div>
 
-                <div className={styles.titleWrapper}>
+                <div className={styles.titleWrapper} data-reveal="animate-fade-in">
                     <h1>Como funciona</h1>
                     <p>Do briefing ao site no ar.</p>
                 </div>
@@ -61,7 +64,7 @@ export default function Process(){
                     <div className={styles.stepContainer} style={{ transform: `translateX(-${current * 100}%)` }}>
                         {steps.map((step, index) => {
                             return(
-                                <div key={index} className={styles.stepCardWrapper}>
+                                <div key={index} className={styles.stepCardWrapper} data-reveal="animate-slide-in-left">
 
                                     <div className={styles.stepCard}>
                                         
