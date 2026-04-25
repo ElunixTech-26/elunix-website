@@ -76,7 +76,7 @@ export default function Hero(){
                     </div>
 
                     <div className={styles.divBtn}>
-                        <Link href={'/'} className={`${styles.primaryBtn}`} data-reveal='animate-fade-up'>
+                        <Link href={'/contato'} className={`${styles.primaryBtn}`} data-reveal='animate-fade-up'>
                             Solicitar orçamento grátis
                             <BsArrowRight />
                         </Link>

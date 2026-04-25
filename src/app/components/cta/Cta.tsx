@@ -15,7 +15,7 @@ export default function Cta(){
                     </div>
 
                     <div className={styles.btnDivWrapper}>
-                        <Link href={'/'} className={styles.primaryBtn}>
+                        <Link href={'/contato'} className={styles.primaryBtn}>
                             <span>Solicitar orçamento grátis</span>
                             <BsArrowRight />
                         </Link>

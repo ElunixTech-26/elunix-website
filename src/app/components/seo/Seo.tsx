@@ -31,7 +31,7 @@ export default function Seo(){
                         <BsArrowRight />
                     </Link>
 
-                    <Link href='/' className={styles.secondaryBtn}> Como funciona o SEO</Link>
+                    <Link href='/services#seo' className={styles.secondaryBtn}> Como funciona o SEO</Link>
                 </div>
             </div>
         </section>

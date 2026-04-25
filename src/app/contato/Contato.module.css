@@ -1,0 +1,224 @@
+.contato{
+    background-color: var(--color-bg-main);
+    padding: 2.5em 1em;
+}
+
+.contatoContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 4em;
+}
+
+.firstDiv{
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+}
+
+.titleSection span{
+    color: var(--color-primary);
+}
+.titleSection{
+    text-align: center;
+}
+
+.firstCard{
+    display: flex;
+    gap: 2em;
+    align-items: center;
+
+    border: 1px solid var(--color-border-soft);
+    background-color: var(--color-bg-soft);
+    padding: .5em 1em;
+    border-radius: 16px;
+    width: auto;
+}
+
+.softText{
+    font-size: .75em;
+    color: var(--color-text-soft);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.wppIcon{
+    background-color: #25d366;
+    box-shadow: 2px 2px 18px rgba(37, 211, 101, 0.5);
+    border-radius: 8px;
+    padding: .75em;
+}
+
+.iconCard{
+    border-radius: 8px;
+    padding: .75em;
+    color: var(--color-primary);
+    background-color: var(--color-primary-soft);
+}
+
+.faqContainer{
+    margin-top: 3em;
+}
+
+.faqCard{
+    display: flex;
+    flex-direction: column;
+    font-weight: 800;
+    font-size: 1.1em;
+    padding: .8em 0;
+    border-bottom: 1px solid var(--color-border-soft);
+    cursor: pointer;
+}
+
+.respostaWrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease;
+}
+
+.respostaWrapper.aberta {
+    grid-template-rows: 1fr;
+    margin-top: 1rem;
+}
+
+.respostaInner {
+    overflow: hidden;
+}
+
+.icon {
+    transition: transform 0.3s ease;
+}
+
+.iconAberto {
+    transform: rotate(45deg);
+}
+
+.secondDiv {
+    display: flex;
+    justify-content: center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+
+    position: sticky;
+    top: 15%;
+
+    height: auto;
+    width: 100%;
+
+    background-color: rgba(129, 141, 248, 0.05);
+
+    gap: 1.2em;
+    padding: 1.5em;
+
+    border-radius: 16px;
+    border: 1px solid var(--color-primary-soft);
+}
+
+.form label {
+    color: var(--color-text-soft);
+    font-size: .8em;
+}
+
+.form input, .form select, .form textarea  {
+    color: var(--color-text-soft);
+    font-size: .9em;
+
+    border: 1px solid var(--color-primary-soft);
+    padding: .8em .6em;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.form textarea {
+    resize: none;
+    overflow: hidden;
+    height: 150px;
+    max-height: auto;
+}
+
+.form textarea:focus {
+    outline: 1px solid var(--color-secondary-soft);
+    box-shadow: 1px 1px 10px var(--color-primary-soft);
+}
+
+.form input:focus{
+    outline: 1px solid var(--color-secondary-soft);
+    box-shadow: 1px 1px 10px var(--color-primary-soft);
+}
+
+.nameEmailGroup, .phoneServiceGroup{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.primaryBtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4em;
+    padding: .8em 1em;
+    border-radius: 12px;
+    
+    background-color: var(--color-primary);
+    box-shadow: 1px 4px 12px rgba(99, 101, 241, 0.25);
+    
+    transition: all 0.3s ease;
+}
+
+.primaryBtn:hover{
+    transform: scale(1.02);
+}
+
+.form span {
+    text-align: center;
+    font-size: .9em;
+}
+
+.form span a{
+    color: var(--color-primary);
+    transition: all 0.3s ease;
+}
+
+.form span a:hover{
+    color: var(--color-secondary);
+}
+
+
+@media (min-width: 768px) {
+    .contato{
+        padding: 3em 6em;
+    }
+
+    .contatoContainer{
+        flex-direction: row;
+    }
+
+    .firstDiv{
+        display: flex;
+        flex-direction: column;
+
+        width: 50%;
+    }
+    .titleSection{
+        text-align: left;
+    }
+
+    .form{
+        flex-direction: column;
+
+        max-height: auto;
+
+        height: 83vh;
+        width: 100%;
+    }
+
+    .nameEmailGroup, .phoneServiceGroup{
+        flex-direction: row;
+        gap: .5em;
+    }
+    
+}

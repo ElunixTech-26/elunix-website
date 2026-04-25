@@ -33,22 +33,22 @@ export default function Footer(){
                     <nav aria-label='Serviços'>
                         <ul>
                             <li>
-                                <Link href={'/'}>Criação de Sites</Link>
+                                <Link href={'/services#sites'}>Criação de Sites</Link>
                             </li>
                             <li>
-                                <Link href={'/'}>Landing Pages</Link>
+                                <Link href={'/services#landing'}>Landing Pages</Link>
                             </li>
                             <li>
-                                <Link href={'/'}>SEO Local</Link>
+                                <Link href={'/services#seo'}>SEO Local</Link>
                             </li>
                             <li>
-                                <Link href={'/'}>Google Meu Negócio</Link>
+                                <Link href={'/services#gmb'}>Google Meu Negócio</Link>
                             </li>
                             <li>
-                                <Link href={'/'}>Manutenção</Link>
+                                <Link href={'/services#manutencao'}>Manutenção</Link>
                             </li>
                             <li>
-                                <Link href={'/'}>Identidade Web</Link>
+                                <Link href={'/services#identidade'}>Identidade Web</Link>
                             </li>
                         </ul>
                     </nav>
@@ -63,14 +63,14 @@ export default function Footer(){
                             <li>
                                 <Link href={'/'}>Portfólio</Link>
                             </li>
-                            <li>
+                            {/* <li>
                                 <Link href={'/'}>Sobre</Link>
-                            </li>
-                            <li>
-                                <Link href={'/'}>Contato</Link>
-                            </li>
+                            </li> */}
                             <li>
                                 <Link href={'/'}>Canoas SEO</Link>
+                            </li>
+                            <li>
+                                <Link href={'/contato'}>Contato</Link>
                             </li>
                         </ul>
                     </nav>
