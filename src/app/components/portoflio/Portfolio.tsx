@@ -19,12 +19,11 @@ export default function Portfolio(){
 
                 <div className={styles.textWrapper}>
                     <p>Cada projeto é desenvolvido sob medida, do design ao SEO.</p>
-                    <Link href={'/'} className={styles.primaryBtn}>
+                    <Link href={'/portfolio'} className={styles.primaryBtn}>
                         <span>Ver Todos</span>
                         <BsArrowRight />
                     </Link>
                 </div>
-
 
 
                 {/* bento grid */}

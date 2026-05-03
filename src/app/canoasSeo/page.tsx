@@ -67,7 +67,11 @@ export default function CanoasSeo(){
                             <BsArrowRight />
                         </Link>
 
-                        <a href="/" target='_blank' className={styles.wppBtn}>
+                        
+                        <a href="https://wa.me/+5551993936710?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Elunix%20%0A%0AGostaria%20de%20entender%20melhor%20como%20voc%C3%AAs%20podem%20ajudar%20a%20estruturar%20e%20fortalecer%20meu%20neg%C3%B3cio."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="WhatsApp" className={styles.wppBtn}>
                             <BsChatFill />
                             Whatsapp
                         </a>
@@ -136,15 +140,18 @@ export default function CanoasSeo(){
                 </div>
                 
                 <div className='flex md:flex-row flex-col items-center gap-6 mt-4'>
-                    <button className={styles.primaryBtn}>
+                    <Link href={'/contato'} className={styles.primaryBtn}>
                         Solicitar Orçamento
                         <BsArrowRight />
-                    </button>
+                    </Link>
 
-                    <button className={styles.wppBtn}>
+                    <a href="https://wa.me/+5551993936710?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Elunix%20%0A%0AGostaria%20de%20entender%20melhor%20como%20voc%C3%AAs%20podem%20ajudar%20a%20estruturar%20e%20fortalecer%20meu%20neg%C3%B3cio."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp" className={styles.wppBtn}>
                         <BsChatFill />
                         Whatsapp Direto
-                    </button>
+                    </a>
                 </div>
             </section>
         </main>

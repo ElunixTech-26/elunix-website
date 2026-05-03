@@ -61,13 +61,13 @@ export default function Footer(){
                     <nav aria-label='Empresa'>
                         <ul>
                             <li>
-                                <Link href={'/'}>Portfólio</Link>
+                                <Link href={'/portfolio'}>Portfólio</Link>
                             </li>
                             {/* <li>
                                 <Link href={'/'}>Sobre</Link>
                             </li> */}
                             <li>
-                                <Link href={'/'}>Canoas SEO</Link>
+                                <Link href={'/canoasSeo'}>Canoas SEO</Link>
                             </li>
                             <li>
                                 <Link href={'/contato'}>Contato</Link>

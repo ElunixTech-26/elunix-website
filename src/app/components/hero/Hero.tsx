@@ -81,7 +81,7 @@ export default function Hero(){
                             <BsArrowRight />
                         </Link>
 
-                        <Link href={'/'} className={`${styles.secondaryBtn}`} data-reveal='animate-fade-up'>
+                        <Link href={'/portfolio'} className={`${styles.secondaryBtn}`} data-reveal='animate-fade-up'>
                             Ver Portfólio
                             <BsArrowUpRight />
                         </Link>
@@ -92,13 +92,13 @@ export default function Hero(){
                 {/* autorithy section */}
                 <div className={styles.autorithyContainer} data-reveal='animate-fade-up'>
                     <div className={styles.autorithyItem}>
-                        <span>+4</span>
-                        <span>PROJETOS ENTREGUES</span>
+                        <span>100%</span>
+                        <span>SITES SOB MEDIDA</span>
                     </div>
                     <div className={styles.divDetail}></div>
                     <div className={styles.autorithyItem}>
-                        <span>5.0 </span>
-                        <span>AVALIAÇÃO GOOGLE</span>
+                        <span>SEO</span>
+                        <span>BASE OTIMIZADA GOOGLE</span>
                     </div>
                     <div className={styles.divDetail}></div>
                     <div className={styles.autorithyItem}>
