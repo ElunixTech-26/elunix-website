@@ -26,7 +26,7 @@ export default function Seo(){
                 </div>
 
                 <div className={styles.secondSection}>
-                    <Link href='/' className={styles.primaryBtn}>
+                    <Link href='/canoasSeo' className={styles.primaryBtn}>
                         <span>Quero aparecer no Google</span>
                         <BsArrowRight />
                     </Link>

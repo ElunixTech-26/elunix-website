@@ -1,6 +1,6 @@
 .hero{
     background: var(--gradient-radial);    
-    padding: 2.5em .5em;
+    padding: 2.5em .8em;
 }
 
 .heroContainer{

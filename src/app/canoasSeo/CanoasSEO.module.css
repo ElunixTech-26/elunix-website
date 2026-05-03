@@ -1,0 +1,342 @@
+
+.canoasSeoContainer{
+    display: flex;
+    flex-direction: column;
+    padding: 2.5em 1em
+}
+
+.titleContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 1.4em;
+    width: 100%;
+    align-items: center;
+}
+
+.titleContainer h1{
+    font-size: 2.5em;
+    text-align: center;
+}
+
+.titleContainer h1 span{
+    color: var(--color-primary);
+}
+
+.titleContainer p{
+    font-size: 1.05em;
+    color: var(--color-text-soft);
+}
+
+.accentPill{
+    display: flex;
+    align-items: center;
+    gap: .8em;
+    border-radius: 50px;
+    padding: .4em 1em;
+    background-color: rgba(99, 101, 241, 0.05);
+    color: var(--color-primary);
+    font-weight: 600;
+    width: 220px;
+    justify-content: center;
+    text-align: center;
+    font-size: .7em;
+
+    border: 2px solid rgba(99, 101, 241, 0.5);  
+}
+
+.pulseBall {
+    font-size: .5em;
+    border-radius: 50%;  
+    animation: pulse 2s infinite;
+    animation-delay: 1s;
+    color: #6366f1;
+    background-color: #6366f1;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(99, 101, 241, 0.5);
+    }
+
+    70% {
+        box-shadow: 0 0 0 12px rgba(0, 255, 110, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 110, 0);
+    }
+}
+
+.primaryBtn{
+    display: flex;
+    align-items: center;
+    gap: .5em;
+
+    background-color: var(--color-primary);
+    padding: 1em 2em;
+    border-radius: 12px;
+    box-shadow: var(--shadow-primary-normal);
+
+    transition: all 0.3s ease;
+}
+
+.primaryBtn:hover, .wppBtn:hover{
+    transform: translateY(-2px);
+}
+
+.wppBtn{
+    display: flex;
+    align-items: center;
+    gap: .5em;
+    padding: 1em 2em;
+    color: rgba(0, 0, 0, 0.814);
+    border-radius: 12px;
+    background-color: #25d366;
+    box-shadow: 2px 2px 18px rgba(37, 211, 101, 0.5);
+    transition: all 0.3s ease;
+}
+
+.cardDiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-height: 80vh;
+    margin-top: 4em;
+}
+
+.problemContainer{
+    padding: 2.5em 1.5em;
+    display: flex;
+    flex-direction: column;
+}
+
+.problemContainer h2{
+    font-size: 2em;
+    text-align: left;
+    margin-top: 2em;
+} 
+
+.subtitleContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.problemContainer h2 span{
+    color: var(--color-primary);
+}
+
+.problemGrid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    
+    margin-top: 4em;
+}
+
+.problemCard{
+    display: flex;
+    flex-direction: column;
+    gap: .6em;
+    
+    border: 1px solid var(--color-border-soft);
+    box-shadow:-2px 2px 0px rgb(116, 0, 0);
+    border-radius: 12px;
+    padding: 2em 1.2em;
+    background-color: var(--color-bg-card);
+    
+    transition: all 0.3s ease;
+}
+
+.problemCard:hover {
+    transform: translateY(-4px);
+}
+
+.problemCard span {
+    font-size: .7em;
+    letter-spacing: 1px;
+    color:  rgb(255, 85, 85);
+}
+
+.problemCard p {
+    font-size: .8em;
+    color:  var(--color-text-soft);
+}
+
+
+.divWhat{
+    display: flex;
+    align-items: center;
+    gap: .8em;
+    margin-top: 4em;
+}
+
+.divWhat span{
+    color: var(--color-primary);
+}
+
+.divDetail{
+    width: 30px;
+    height: 1.5px;
+    background-color: var(--color-primary);
+}
+
+.entregaGrid{
+    margin-top: 2em;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr;
+    border: 1px solid var(--color-border-soft);
+    background-color: var(--color-bg-card);
+    padding: 2.5em 1.5em;
+    border-radius: 12px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.ganhoContainer{
+    padding: 2.5em 1.5em
+}
+
+.titleGanhoContainer{
+    display: flex;
+    width: 100%;
+    margin-top: 1em;
+}
+
+.titleGanhoContainer h2{
+    font-size: 1.8em;
+}
+
+.titleGanhoContainer span{
+    color: var(--color-primary);
+}
+
+.checkIcon{
+    background: var(--gradient-primary);
+    padding: .1em;
+    border-radius: 4px;
+}
+
+.canoasCtaSection{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-bg-card);
+    padding: 4.5em 1em;
+
+    margin-top: 2em;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    gap: 1em;
+}
+
+.canoasCtaSection h1{
+    font-size: 2em;
+}
+
+.canoasCtaSection h1 span{
+    color: var(--color-primary);
+}
+
+.titleDiv{
+    display: flex;
+    flex-direction: column;
+    gap: .4em;
+    max-width: 100%;
+}
+
+@media (min-width: 768px) {    
+    
+    .canoasSeo{
+        padding: 3em 0 0;
+    }
+    
+    .canoasSeoContainer{
+        flex-direction: row;    
+        padding: 3em 6em
+    }
+    
+    .titleContainer h1{
+        font-size: 4.5em;
+        text-align: left;
+    }
+    
+    .titleContainer{
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+        width: 50%;
+        align-items: start;
+    }
+    
+    
+    .cardDiv{
+        display: flex;
+        max-height: 100px;
+        margin-top: 12em;
+        width: 50%;
+        height: 100px;
+        margin-bottom: 20em;
+    }
+    
+    .problemContainer{
+        padding: 3em 6em
+    }
+    
+    .problemContainer h2{
+        margin-top: 0;
+        font-size: 3.5em;
+        text-align: left    ;
+    }
+    
+    
+    .subtitleContainer{
+        align-items: start;
+        justify-content: start;
+        width: 80%;
+    }
+    
+    .problemGrid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .ganhoContainer {
+        padding: 3em 6em
+    }
+    
+    .titleGanhoContainer{
+        display: flex;
+        max-width: 60%;
+    }
+    
+    .titleGanhoContainer h2{
+        font-size: 3em;
+    }
+    
+    .entregaGrid{
+        grid-template-columns: repeat(2, 1fr);
+        padding: 2.5em 3em;
+    }
+    
+    .canoasCtaSection{
+        padding: 5em 6em;
+        margin-top: 2em;
+    }
+    
+    .canoasCtaSection h1{
+        font-size: 3em;
+    }
+
+    .titleDiv{
+        display: flex;
+        flex-direction: column;
+        gap: .8em;
+        max-width: 70%;
+    }
+
+}
