@@ -26,7 +26,14 @@ const myServices = [
         link: "https://danidermato.com/",
         cidade: "Canoas, RS",
         img: "/danidermato-desktop.png"
-    }
+    },
+    {
+        title: "Pit Stop Centro Automotvo em Canoas",
+        category: "LANDING PAGE",
+        link: "https://pitstopcanoas.com.br/",
+        cidade: "Canoas, RS",
+        img: "/pitstopcanoas-desktop.png"
+    },
 ]
 
 export default function PortfolioPage() {
