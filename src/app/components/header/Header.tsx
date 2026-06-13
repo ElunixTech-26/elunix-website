@@ -32,7 +32,7 @@ export default function Header(){
                             <Link className={styles.navLink} href={'/services'}>Serviços</Link>
                         </li>
                         <li>
-                            <Link className={styles.navLink} href={'/portfolio'}>Portóflio</Link>
+                            <Link className={styles.navLink} href={'/portfolio'}>Portfólio</Link>
                         </li>
                         {/* <li>
                             <Link className={styles.navLink} href={'/'}>Sobre</Link>
