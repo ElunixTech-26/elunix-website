@@ -235,11 +235,11 @@
     gap: 1em;
 }
 
-.canoasCtaSection h1{
+.canoasCtaSection h2{
     font-size: 2em;
 }
 
-.canoasCtaSection h1 span{
+.canoasCtaSection h2 span{
     color: var(--color-primary);
 }
 
@@ -328,7 +328,7 @@
         margin-top: 2em;
     }
     
-    .canoasCtaSection h1{
+    .canoasCtaSection h2{
         font-size: 3em;
     }
 

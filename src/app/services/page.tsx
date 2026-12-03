@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import styles from './Services.module.css';
 import { useEffect, useState } from 'react';
-import { BsArrowRight, BsBullseye, BsCheck, BsCodeSlash, BsGear, BsGeoAltFill, BsPaletteFill, BsSearch } from 'react-icons/bs';
+import { BsArrowRight, BsBullseye, BsCheck, BsCodeSlash, BsGear, BsGeoAltFill, BsSearch } from 'react-icons/bs';
 import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
 
   const services = [
@@ -14,9 +14,6 @@ import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
       tagline: "Sites institucionais em Next.js, construídos do zero.",
       description:
         "Desenvolvemos sites institucionais completos, modernos e responsivos, com foco em performance e experiência do usuário. Cada site é único e desenvolvido para representar sua marca com excelência.",
-
-        // opção 2 de texto
-        // "Nada de templates WordPress engessados. Desenvolvemos seu site com código próprio, design system consistente e performance de verdade. Cada pixel pensado para converter visitante em cliente."
       includes: [
         "Design exclusivo e responsivo",
         "CMS para você editar",
@@ -26,7 +23,6 @@ import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
         "Código próprio em Next.js",
       ],
       technologies: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
-      pricing: "a partir de R$ 1.500,00",
     },
     {
       id: "landing",
@@ -44,7 +40,6 @@ import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
         "Analytics e rastreamento de conversões",
       ],
       technologies: ["Next.js", "Motion", "Analytics", "Conversion Tools"],
-      pricing: "a partir de R$ 600,00",
     },
     {
       id: "seo",
@@ -62,7 +57,6 @@ import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
         "Monitoramento de rankings",
       ],
       technologies: ["Google Search Console", "Analytics", "Schema Markup", "Technical SEO"],
-      pricing: "a partir de R$ 790/mês",
     },
     {
       id: "gmb",
@@ -80,7 +74,6 @@ import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
         "Relatórios de insights mensais",
       ],
       technologies: ["Google My Business", "Local SEO", "Google Maps"],
-      pricing: "a partir de R$ 490/mês",
     },
     {
       id: "manutencao",
@@ -98,25 +91,6 @@ import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
         "Relatório mensal de status",
       ],
       technologies: ["Monitoring Tools", "Security", "Vercel", "Support"],
-      pricing: "a partir de R$ 290/mês",
-    },
-    {
-      id: "identidade",
-      icon: BsPaletteFill,
-      name: "Identidade Visual Web",
-      tagline: "Design system completo para seu site",
-      description:
-        "Criamos uma identidade visual coesa e profissional para seu site, incluindo paleta de cores, tipografia, componentes e guia de estilos. Tudo documentado para manter consistência.",
-      includes: [
-        "Paleta de cores personalizada",
-        "Seleção de tipografia premium",
-        "Biblioteca de componentes UI",
-        "Guia de estilos completo",
-        "Ícones e elementos gráficos",
-        "Mockups de apresentação",
-      ],
-      technologies: ["Figma", "Design Systems", "UI/UX", "Branding"],
-      pricing: "a partir de R$ 690,00",
     },
   ];
 
@@ -184,15 +158,11 @@ export default function Services(){
                                 </div>
 
                                 <div className={styles.divCtaService} >
-                                    <Link href={"/"} className={styles.goToContactDiv}>
+                                    <Link href={"/contato"} className={styles.goToContactDiv}>
                                         <span>Solicitar esse serviço</span>
                                         <BsArrowRight /> 
                                     </Link>
 
-                                    <div className={styles.divInvestimentoValue}>
-                                        <span className='text-soft'>INVESTIMENTO</span>
-                                        <span className={styles.priceText}>{service.pricing}</span>
-                                    </div>
                                 </div>
                             </div>
 

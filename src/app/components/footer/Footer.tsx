@@ -16,7 +16,7 @@ export default function Footer(){
                         </h3>
                     </Link>
 
-                    <p className={styles.description}>Sites que convertem. Onde houver busca, você aparece.</p>
+                    <p className={styles.description}>Sites, SEO local e Google Meu Negócio para negócios de Canoas e região. Do lançamento ao acompanhamento.</p>
 
                     <div className='flex items-center gap-2'>
                         <a href="mailto:elunixtech@gmail.com" 
@@ -46,9 +46,6 @@ export default function Footer(){
                             </li>
                             <li>
                                 <Link href={'/services#manutencao'}>Manutenção</Link>
-                            </li>
-                            <li>
-                                <Link href={'/services#identidade'}>Identidade Web</Link>
                             </li>
                         </ul>
                     </nav>
@@ -90,7 +87,7 @@ export default function Footer(){
             </div>
 
             <div className={`${styles.copy} flex justify-between items-center mt-8`}>
-                <span>© 2026 Elunix · Todos os direitos reservados.</span>
+                <span>© {new Date().getFullYear()} Elunix · Todos os direitos reservados.</span>
                 <span>Developed By Elunix</span>
             </div>
 

@@ -1,0 +1,33 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  margin: 0;
+  padding: 2rem;
+  border-radius: 20px;
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-bg-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.card blockquote {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: var(--color-text-main);
+}
+
+.card figcaption {
+  display: grid;
+  font-size: 0.9rem;
+}
+
+.card figcaption span {
+  color: var(--color-text-soft);
+}

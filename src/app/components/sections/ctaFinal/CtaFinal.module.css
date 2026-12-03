@@ -1,0 +1,28 @@
+.caixa {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 5vw, 4rem);
+  border-radius: 28px;
+  border: 1px solid var(--color-border-accent);
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(99, 102, 241, 0.22), transparent 60%),
+    var(--color-bg-soft);
+}
+
+.caixa h2 {
+  max-width: 16ch;
+  margin-inline: auto;
+}
+
+.caixa :global(.lead) {
+  margin: 1.25rem auto 0;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2.25rem;
+}

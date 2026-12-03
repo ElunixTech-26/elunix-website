@@ -1,0 +1,103 @@
+.hero {
+  position: relative;
+  padding-block: clamp(4rem, 9vw, 7.5rem) clamp(4rem, 8vw, 6rem);
+  overflow: hidden;
+}
+
+/* Um único brilho, discreto, atrás do visual. Antes tinha glow em tudo. */
+.hero::before {
+  content: "";
+  position: absolute;
+  right: -10%;
+  top: 10%;
+  width: 640px;
+  height: 640px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.16) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.texto h1 {
+  margin-bottom: 1.5rem;
+}
+
+.h1Muted {
+  color: var(--color-text-soft);
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2.25rem;
+}
+
+.visual {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.cardMes {
+  flex: none;
+  margin-bottom: 14%;
+  padding: 1.1rem 1.25rem;
+  border-radius: 14px;
+  background: rgba(17, 23, 42, 0.92);
+  border: 1px solid var(--color-border-accent);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.8);
+}
+
+.cardTitulo {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  margin-bottom: 0.6rem;
+}
+
+.cardMes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.92rem;
+  color: var(--color-text-main);
+}
+
+.cardMes li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cardMes svg {
+  color: #4ade80;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .visual {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cardMes {
+    margin: 0;
+  }
+}

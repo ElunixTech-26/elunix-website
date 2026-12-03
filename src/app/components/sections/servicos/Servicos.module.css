@@ -1,0 +1,95 @@
+.cabecalho {
+  max-width: 720px;
+  margin-bottom: 3.5rem;
+}
+
+.colunas {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.coluna {
+  border: 1px solid var(--color-border-soft);
+  border-radius: 20px;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  background: var(--color-bg-soft);
+}
+
+.destaque {
+  border-color: var(--color-border-accent);
+  background: linear-gradient(180deg, rgba(99, 102, 241, 0.08), transparent 60%), var(--color-bg-soft);
+}
+
+.colunaTopo {
+  margin-bottom: 1.5rem;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-soft);
+  color: var(--color-text-main);
+  margin-bottom: 0.75rem;
+}
+
+.tagMensal {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lista li + li {
+  border-top: 1px solid var(--color-border-soft);
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+}
+
+.item h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.item p {
+  color: var(--color-text-soft);
+  font-size: 0.97rem;
+}
+
+.seta {
+  flex: none;
+  margin-top: 0.3rem;
+  color: var(--color-text-soft);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.item:hover .seta {
+  color: var(--color-secondary);
+  transform: translate(3px, -3px);
+}
+
+/* :has() deixa o card inteiro reagir quando qualquer item dentro dele recebe hover */
+.coluna:has(.item:hover) {
+  border-color: var(--color-border-accent);
+}
+
+@media (max-width: 900px) {
+  .colunas {
+    grid-template-columns: 1fr;
+  }
+}

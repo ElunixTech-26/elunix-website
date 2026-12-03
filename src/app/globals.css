@@ -60,17 +60,19 @@
   }
 
   h1 {
-    font-size: 64px;
-    font-weight: 800;
-    line-height: 1.05;
-    letter-spacing: -2px;
+    font-size: clamp(2.5rem, 4.6vw, 4.3rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
   }
 
   h2 {
-    font-size: 44px;
-    font-weight: 800;
-    line-height: 1.1;
-    letter-spacing: -1px;
+    font-size: clamp(2rem, 4.2vw, 3.4rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
   }
 
   h3 {
@@ -95,17 +97,6 @@
     color: inherit;
   }
 
-  @media (max-width: 768px) {
-    h1 {
-      font-size: 2.8em;
-      letter-spacing: -1px;
-    }
-
-    h2 {
-      font-size: 28px;
-      letter-spacing: -0.5px;
-    }
-  }
 }
 
 /* Utility classes */
@@ -241,4 +232,127 @@
 * {
   scrollbar-width: thin;
   scrollbar-color: var(--color-bg-card) var(--color-bg-main);
+}
+
+/* ============================================================
+   v2 (2027): utilitários compartilhados pelas seções da home
+   ============================================================ */
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2rem);
+}
+
+.section {
+  padding-block: clamp(4.5rem, 8vw, 7rem);
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.lead {
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  line-height: 1.6;
+  color: var(--color-text-soft);
+  max-width: 56ch;
+  text-wrap: pretty;
+}
+
+.muted {
+  color: var(--color-text-soft);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.98rem;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: var(--color-text-main);
+  color: var(--color-bg-main);
+}
+
+.btn-primary:hover {
+  background: #fff;
+}
+
+.btn-ghost {
+  border: 1px solid var(--color-border-soft);
+  color: var(--color-text-main);
+}
+
+.btn-ghost:hover {
+  border-color: var(--color-border-accent);
+}
+
+/* Moldura de navegador pros prints dos projetos */
+.browser {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-bg-card);
+}
+
+.browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.browser-bar span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.browser-bar small {
+  margin-left: 10px;
+  font-size: 0.72rem;
+  color: var(--color-text-soft);
+  letter-spacing: 0.02em;
+}
+
+/* Animação ligada ao scroll, só com CSS (sem IntersectionObserver).
+   Navegador sem suporte simplesmente mostra o conteúdo parado. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

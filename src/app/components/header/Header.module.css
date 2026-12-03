@@ -39,7 +39,7 @@
     gap: .5em;
     padding: .7em 1.2em;
     background-color: var(--color-primary);
-    border-radius: 12px;
+    border-radius: 999px;
     transition: all 0.3s ease;
 }
 

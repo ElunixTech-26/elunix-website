@@ -1,0 +1,355 @@
+/* Celular: moldura escura, tela clara (o contraste com o site escuro puxa o olho) */
+.celular {
+  position: relative;
+  width: 300px;
+  aspect-ratio: 9 / 19;
+  padding: 11px;
+  border-radius: 46px;
+  background: #0b0f1c;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 0 0 2px #1a2035,
+    0 50px 90px -30px rgba(0, 0, 0, 0.85),
+    0 0 80px -20px rgba(99, 102, 241, 0.35);
+}
+
+.tela {
+  position: relative;
+  height: 100%;
+  border-radius: 36px;
+  overflow: hidden;
+  background: #f6f7fb;
+  color: #1f2333;
+  padding: 52px 14px 14px;
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.ilha {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  translate: -50% 0;
+  width: 88px;
+  height: 24px;
+  border-radius: 999px;
+  background: #0b0f1c;
+  z-index: 5;
+}
+
+/* ---------- Busca ---------- */
+.busca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(20, 24, 40, 0.1);
+  font-size: 0.9rem;
+}
+
+.lupa {
+  flex: none;
+  color: #6366f1;
+}
+
+.texto {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: clip;
+}
+
+.cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 1px;
+  vertical-align: -2px;
+  background: #6366f1;
+  animation: piscar 0.9s steps(1) infinite;
+}
+
+.cursorOff {
+  opacity: 0;
+  animation: none;
+}
+
+@keyframes piscar {
+  50% {
+    opacity: 0;
+  }
+}
+
+.abas {
+  display: flex;
+  gap: 16px;
+  padding: 12px 6px 0;
+  font-size: 0.72rem;
+  color: #8a90a6;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.abasOn {
+  opacity: 1;
+}
+
+.abaAtiva {
+  color: #1f2333;
+  font-weight: 600;
+  border-bottom: 2px solid #6366f1;
+  padding-bottom: 4px;
+}
+
+/* ---------- Estado base dos blocos animados ---------- */
+.resultado,
+.mapa,
+.notificacao {
+  opacity: 0;
+  transition:
+    opacity 0.45s ease,
+    transform 0.55s cubic-bezier(0.2, 0.9, 0.25, 1.15);
+}
+
+/* .on vem com dupla classe pra ganhar dos transforms de cada bloco, declarados depois */
+.resultado.on,
+.mapa.on,
+.notificacao.on {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Card do resultado ---------- */
+.resultado {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 6px 24px -8px rgba(20, 24, 40, 0.18);
+  transform: translateY(18px);
+}
+
+.patrocinio {
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6366f1;
+  background: rgba(99, 102, 241, 0.1);
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.resultado h4 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 1.12rem;
+  color: #11152a;
+  margin: 0 0 4px;
+}
+
+.nota {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.estrelas {
+  display: inline-flex;
+  gap: 1px;
+  color: #f5b301;
+  font-size: 0.7rem;
+}
+
+.qtd {
+  color: #8a90a6;
+  font-weight: 400;
+}
+
+.categoria,
+.aberto {
+  font-size: 0.74rem;
+  color: #5b6178;
+  margin: 3px 0 0;
+}
+
+.aberto b {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.acoes {
+  display: flex;
+  gap: 5px;
+  margin-top: 12px;
+}
+
+.acoes span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 8px;
+  border-radius: 999px;
+  border: 1px solid #e3e6ef;
+  font-size: 0.64rem;
+  color: #3b4160;
+  white-space: nowrap;
+}
+
+.acaoWpp {
+  border-color: #25d366 !important;
+  color: #128c4a !important;
+}
+
+/* ---------- Mapa ---------- */
+.mapa {
+  position: relative;
+  margin-top: 12px;
+  height: 150px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #e8ecf3;
+  transform: translateY(18px);
+}
+
+/* Ruas desenhadas só com gradientes */
+.ruas {
+  position: absolute;
+  inset: -20px;
+  background:
+    linear-gradient(90deg, transparent 47%, #fff 47%, #fff 53%, transparent 53%),
+    linear-gradient(0deg, transparent 58%, #fff 58%, #fff 63%, transparent 63%),
+    linear-gradient(28deg, transparent 30%, #fff 30%, #fff 33%, transparent 33%),
+    linear-gradient(-62deg, transparent 70%, #dfe9d8 70%, #dfe9d8 88%, transparent 88%),
+    linear-gradient(0deg, transparent 18%, #fff 18%, #fff 21%, transparent 21%);
+  transform: rotate(-6deg);
+}
+
+.pin {
+  position: absolute;
+  left: 50%;
+  top: 30%;
+  translate: -50% -50%;
+  font-size: 2.1rem;
+  color: #ea4335;
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.25));
+  opacity: 0;
+  transform: translateY(-60px);
+}
+
+.on .pin {
+  animation: pinCai 0.7s cubic-bezier(0.3, 1.4, 0.5, 1) 0.15s forwards;
+}
+
+.sombraPin {
+  position: absolute;
+  left: 50%;
+  top: calc(30% + 18px);
+  width: 16px;
+  height: 5px;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.2);
+  scale: 0;
+}
+
+.on .sombraPin {
+  animation: sombra 0.5s ease 0.45s forwards;
+}
+
+/* Ponto azul do "você está aqui", pulsando */
+.voce {
+  position: absolute;
+  left: 26%;
+  bottom: 24%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #4285f4;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 0 rgba(66, 133, 244, 0.5);
+  animation: pulso 1.8s ease-out infinite;
+}
+
+@keyframes pinCai {
+  0% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sombra {
+  to {
+    scale: 1;
+  }
+}
+
+@keyframes pulso {
+  to {
+    box-shadow: 0 0 0 14px rgba(66, 133, 244, 0);
+  }
+}
+
+/* ---------- Notificação ---------- */
+.notificacao {
+  position: absolute;
+  top: 42px;
+  left: 10px;
+  right: 10px;
+  z-index: 4;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 11px 12px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 34px -10px rgba(20, 24, 40, 0.4);
+  transform: translateY(-120%);
+}
+
+.notifIcone {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: #25d366;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.notificacao strong {
+  display: block;
+  font-size: 0.74rem;
+  color: #11152a;
+}
+
+.notificacao p {
+  font-size: 0.74rem;
+  line-height: 1.35;
+  color: #3b4160;
+  margin: 2px 0 0;
+}
+
+@media (max-width: 900px) {
+  .celular {
+    width: 280px;
+  }
+
+  .tela {
+    padding-inline: 11px;
+  }
+}

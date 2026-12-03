@@ -7,7 +7,7 @@ import { useState } from 'react';
 const faq = [
     {
         pergunta: "Quanto custa um site?",
-        resposta: "Depende do escopo. Sites institucionais começam em R$ 2.000 e landing pages em R$ 800. Orçamento personalizado em até 24h após o briefing."
+        resposta: "Depende do escopo. Depois de uma conversa rápida sobre o seu negócio, você recebe uma proposta com escopo e valor fechados, em até 24h após o briefing."
     },
     {
         pergunta: "Quanto tempo leva?",

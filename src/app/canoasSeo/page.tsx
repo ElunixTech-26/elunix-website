@@ -135,7 +135,7 @@ export default function CanoasSeo(){
 
             <section className={styles.canoasCtaSection} data-reveal="animate-fade-in">
                 <div className={styles.titleDiv}>
-                    <h1>Seu site em Canoas, feito para <span>gerar resultados</span>.</h1>
+                    <h2>Seu site em Canoas, feito para <span>gerar resultados</span>.</h2>
                     <p>Orçamento grátis em até 24h. Sem compromisso.</p>
                 </div>
                 
