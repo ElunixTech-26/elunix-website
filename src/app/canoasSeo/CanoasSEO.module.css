@@ -1,342 +1,212 @@
-
-.canoasSeoContainer{
-    display: flex;
-    flex-direction: column;
-    padding: 2.5em 1em
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  padding-block: clamp(4rem, 9vw, 7rem) clamp(3rem, 6vw, 5rem);
+  overflow: hidden;
 }
 
-.titleContainer{
-    display: flex;
-    flex-direction: column;
-    gap: 1.4em;
-    width: 100%;
-    align-items: center;
+.hero::before {
+  content: "";
+  position: absolute;
+  right: -10%;
+  top: 0;
+  width: 620px;
+  height: 620px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.14) 0%, transparent 65%);
+  pointer-events: none;
 }
 
-.titleContainer h1{
-    font-size: 2.5em;
-    text-align: center;
+.heroGrid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
 }
 
-.titleContainer h1 span{
-    color: var(--color-primary);
+.heroGrid h1 {
+  margin-bottom: 1.5rem;
 }
 
-.titleContainer p{
-    font-size: 1.05em;
-    color: var(--color-text-soft);
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
-.accentPill{
-    display: flex;
-    align-items: center;
-    gap: .8em;
-    border-radius: 50px;
-    padding: .4em 1em;
-    background-color: rgba(99, 101, 241, 0.05);
-    color: var(--color-primary);
-    font-weight: 600;
-    width: 220px;
-    justify-content: center;
-    text-align: center;
-    font-size: .7em;
-
-    border: 2px solid rgba(99, 101, 241, 0.5);  
+.destaque {
+  color: var(--color-secondary);
 }
 
-.pulseBall {
-    font-size: .5em;
-    border-radius: 50%;  
-    animation: pulse 2s infinite;
-    animation-delay: 1s;
-    color: #6366f1;
-    background-color: #6366f1;
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2.25rem;
 }
 
-@keyframes pulse {
-    0% {
-        box-shadow: 0 0 0 0 rgba(99, 101, 241, 0.5);
-    }
-
-    70% {
-        box-shadow: 0 0 0 12px rgba(0, 255, 110, 0);
-    }
-
-    100% {
-        box-shadow: 0 0 0 0 rgba(0, 255, 110, 0);
-    }
+.mapa {
+  display: flex;
+  justify-content: center;
 }
 
-.primaryBtn{
-    display: flex;
-    align-items: center;
-    gap: .5em;
-
-    background-color: var(--color-primary);
-    padding: 1em 2em;
-    border-radius: 12px;
-    box-shadow: var(--shadow-primary-normal);
-
-    transition: all 0.3s ease;
+/* ---------- Abertura ---------- */
+.abertura {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
 }
 
-.primaryBtn:hover, .wppBtn:hover{
-    transform: translateY(-2px);
+.textoAbertura {
+  display: grid;
+  gap: 1.1rem;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: var(--color-text-soft);
+  max-width: 60ch;
 }
 
-.wppBtn{
-    display: flex;
-    align-items: center;
-    gap: .5em;
-    padding: 1em 2em;
-    color: rgba(0, 0, 0, 0.814);
-    border-radius: 12px;
-    background-color: #25d366;
-    box-shadow: 2px 2px 18px rgba(37, 211, 101, 0.5);
-    transition: all 0.3s ease;
+.textoAbertura strong {
+  color: var(--color-text-main);
+  font-weight: 600;
 }
 
-.cardDiv{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    max-height: 80vh;
-    margin-top: 4em;
+/* ---------- Problemas ---------- */
+.faixa {
+  background: var(--color-bg-soft);
+  border-block: 1px solid var(--color-border-soft);
 }
 
-.problemContainer{
-    padding: 2.5em 1.5em;
-    display: flex;
-    flex-direction: column;
+.cabecalho {
+  max-width: 760px;
+  margin-bottom: 3.5rem;
 }
 
-.problemContainer h2{
-    font-size: 2em;
-    text-align: left;
-    margin-top: 2em;
-} 
-
-.subtitleContainer{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
+.problemas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
 }
 
-.problemContainer h2 span{
-    color: var(--color-primary);
+.problemas li {
+  padding: 1.75rem;
+  border-radius: 18px;
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-bg-main);
 }
 
-.problemGrid{
-    display: grid;
+.numero {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  color: var(--color-secondary);
+  margin-bottom: 1rem;
+}
+
+.problemas h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.problemas p {
+  font-size: 0.95rem;
+  color: var(--color-text-soft);
+}
+
+/* ---------- Entregas ---------- */
+.entregasGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
+}
+
+.entregas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--color-border-soft);
+}
+
+.entregas li {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--color-border-soft);
+  color: var(--color-text-main);
+}
+
+.entregas svg {
+  flex: none;
+  font-size: 1.25rem;
+  color: #4ade80;
+}
+
+/* ---------- Área de atendimento ---------- */
+.area {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
+}
+
+.area :global(.lead) {
+  margin-top: 1.25rem;
+}
+
+.subtitulo {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-soft);
+  margin-bottom: 0.9rem;
+}
+
+.subtitulo + .chips {
+  margin-bottom: 2rem;
+}
+
+.chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chips li {
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-soft);
+  font-size: 0.92rem;
+  color: var(--color-text-main);
+}
+
+@media (max-width: 1000px) {
+  .problemas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .heroGrid,
+  .abertura,
+  .entregasGrid,
+  .area {
     grid-template-columns: 1fr;
-    gap: 30px;
-    
-    margin-top: 4em;
+  }
 }
 
-.problemCard{
-    display: flex;
-    flex-direction: column;
-    gap: .6em;
-    
-    border: 1px solid var(--color-border-soft);
-    box-shadow:-2px 2px 0px rgb(116, 0, 0);
-    border-radius: 12px;
-    padding: 2em 1.2em;
-    background-color: var(--color-bg-card);
-    
-    transition: all 0.3s ease;
-}
-
-.problemCard:hover {
-    transform: translateY(-4px);
-}
-
-.problemCard span {
-    font-size: .7em;
-    letter-spacing: 1px;
-    color:  rgb(255, 85, 85);
-}
-
-.problemCard p {
-    font-size: .8em;
-    color:  var(--color-text-soft);
-}
-
-
-.divWhat{
-    display: flex;
-    align-items: center;
-    gap: .8em;
-    margin-top: 4em;
-}
-
-.divWhat span{
-    color: var(--color-primary);
-}
-
-.divDetail{
-    width: 30px;
-    height: 1.5px;
-    background-color: var(--color-primary);
-}
-
-.entregaGrid{
-    margin-top: 2em;
-    display: grid;
-    gap: 30px;
+@media (max-width: 560px) {
+  .problemas {
     grid-template-columns: 1fr;
-    border: 1px solid var(--color-border-soft);
-    background-color: var(--color-bg-card);
-    padding: 2.5em 1.5em;
-    border-radius: 12px;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-}
-
-.ganhoContainer{
-    padding: 2.5em 1.5em
-}
-
-.titleGanhoContainer{
-    display: flex;
-    width: 100%;
-    margin-top: 1em;
-}
-
-.titleGanhoContainer h2{
-    font-size: 1.8em;
-}
-
-.titleGanhoContainer span{
-    color: var(--color-primary);
-}
-
-.checkIcon{
-    background: var(--gradient-primary);
-    padding: .1em;
-    border-radius: 4px;
-}
-
-.canoasCtaSection{
-    display: flex;
-    flex-direction: column;
-    background-color: var(--color-bg-card);
-    padding: 4.5em 1em;
-
-    margin-top: 2em;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-
-    gap: 1em;
-}
-
-.canoasCtaSection h2{
-    font-size: 2em;
-}
-
-.canoasCtaSection h2 span{
-    color: var(--color-primary);
-}
-
-.titleDiv{
-    display: flex;
-    flex-direction: column;
-    gap: .4em;
-    max-width: 100%;
-}
-
-@media (min-width: 768px) {    
-    
-    .canoasSeo{
-        padding: 3em 0 0;
-    }
-    
-    .canoasSeoContainer{
-        flex-direction: row;    
-        padding: 3em 6em
-    }
-    
-    .titleContainer h1{
-        font-size: 4.5em;
-        text-align: left;
-    }
-    
-    .titleContainer{
-        display: flex;
-        flex-direction: column;
-        gap: 1em;
-        width: 50%;
-        align-items: start;
-    }
-    
-    
-    .cardDiv{
-        display: flex;
-        max-height: 100px;
-        margin-top: 12em;
-        width: 50%;
-        height: 100px;
-        margin-bottom: 20em;
-    }
-    
-    .problemContainer{
-        padding: 3em 6em
-    }
-    
-    .problemContainer h2{
-        margin-top: 0;
-        font-size: 3.5em;
-        text-align: left    ;
-    }
-    
-    
-    .subtitleContainer{
-        align-items: start;
-        justify-content: start;
-        width: 80%;
-    }
-    
-    .problemGrid{
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-    .ganhoContainer {
-        padding: 3em 6em
-    }
-    
-    .titleGanhoContainer{
-        display: flex;
-        max-width: 60%;
-    }
-    
-    .titleGanhoContainer h2{
-        font-size: 3em;
-    }
-    
-    .entregaGrid{
-        grid-template-columns: repeat(2, 1fr);
-        padding: 2.5em 3em;
-    }
-    
-    .canoasCtaSection{
-        padding: 5em 6em;
-        margin-top: 2em;
-    }
-    
-    .canoasCtaSection h2{
-        font-size: 3em;
-    }
-
-    .titleDiv{
-        display: flex;
-        flex-direction: column;
-        gap: .8em;
-        max-width: 70%;
-    }
-
+  }
 }

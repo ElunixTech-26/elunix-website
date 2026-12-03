@@ -1,7 +1,9 @@
 import { BsPlus } from "react-icons/bs";
 import styles from "./Faq.module.css";
 
-const perguntas = [
+export type Pergunta = { p: string; r: string };
+
+const PERGUNTAS_HOME: Pergunta[] = [
   {
     p: "Preciso contratar o acompanhamento mensal?",
     r: "Não. Você pode contratar só o site. O acompanhamento é para quem quer o site e o perfil do Google sempre atualizados, sem precisar se preocupar com isso.",
@@ -20,18 +22,24 @@ const perguntas = [
   },
 ];
 
-// FAQPage em JSON-LD: o Google entende que é uma seção de perguntas e respostas.
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: perguntas.map((q) => ({
-    "@type": "Question",
-    name: q.p,
-    acceptedAnswer: { "@type": "Answer", text: q.r },
-  })),
+type Props = {
+  perguntas?: Pergunta[];
+  titulo?: string;
 };
 
-export default function Faq() {
+// Sem props usa as perguntas da home. Cada página pode passar as suas.
+export default function Faq({ perguntas = PERGUNTAS_HOME, titulo = "Perguntas que todo cliente faz." }: Props) {
+  // FAQPage em JSON-LD: o Google entende que é uma seção de perguntas e respostas.
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: perguntas.map((q) => ({
+      "@type": "Question",
+      name: q.p,
+      acceptedAnswer: { "@type": "Answer", text: q.r },
+    })),
+  };
+
   return (
     <section className="section" id="duvidas">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
@@ -39,7 +47,7 @@ export default function Faq() {
       <div className={`container ${styles.grid}`}>
         <div className="reveal">
           <span className="eyebrow">Dúvidas</span>
-          <h2>Perguntas que todo cliente faz.</h2>
+          <h2>{titulo}</h2>
         </div>
 
         {/* <details> nativo: abre e fecha sem JavaScript */}

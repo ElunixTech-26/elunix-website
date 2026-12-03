@@ -60,6 +60,10 @@ export default function Servicos() {
         <div className={`${styles.cabecalho} reveal`}>
           <span className="eyebrow">Serviços</span>
           <h2>Do site no ar ao cliente chegando.</h2>
+          <p className={`lead ${styles.local}`}>
+            Está em Canoas? Veja como funciona a{" "}
+            <Link href="/canoasSeo">criação de sites em Canoas</Link>.
+          </p>
         </div>
 
         <div className={styles.colunas}>

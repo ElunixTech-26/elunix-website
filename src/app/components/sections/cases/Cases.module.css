@@ -12,6 +12,11 @@
   gap: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem);
 }
 
+/* 3 projetos: uma linha só, sem card sobrando sozinho embaixo */
+.tres {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .card {
   display: block;
   container-type: inline-size; /* o card se ajusta ao próprio tamanho */

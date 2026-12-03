@@ -64,7 +64,7 @@ export default function Footer(){
                                 <Link href={'/'}>Sobre</Link>
                             </li> */}
                             <li>
-                                <Link href={'/canoasSeo'}>Canoas SEO</Link>
+                                <Link href={'/canoasSeo'}>Criação de sites em Canoas</Link>
                             </li>
                             <li>
                                 <Link href={'/contato'}>Contato</Link>
